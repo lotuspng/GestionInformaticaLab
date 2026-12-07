@@ -1,7 +1,24 @@
 GestionInformaticaLab
+
+
+
+
 Estudiante Erick Joel Valdez 2026-1792
+
+
+
+
+
 Profesor Gamalier Reyes Del Carmen
+
+
+
+
+
 NOTA: Iba a incluir la "ñ" pero mi laptop de estudios decidió morirse asi que tuve que usar la provisional  y no me dio el tiempo para cambiarla
+
+
+
 
 es un sistema de gestion de laboratorio con 3 casos individuales que maneja datos clave para el manejo correcto de etas entre ellas la ram, uso, condicion y todo eso con un menu con opcion multiple
 Datos de entrada: Ram, modelo, identificador de maquina, condicion, una de las opciones seleccionadas
