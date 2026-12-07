@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 using namespace std;
-//seteando constructor builders y geters
+//seteando constructo y geters
 class Computadora {
 private:
     string codigo;
